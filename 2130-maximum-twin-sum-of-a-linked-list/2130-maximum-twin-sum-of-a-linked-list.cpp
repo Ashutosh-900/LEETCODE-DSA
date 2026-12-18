@@ -36,8 +36,7 @@ ListNode* reverse(ListNode* &head){
 public:
     int pairSum(ListNode* head) {
         ListNode* middle = getMid(head);
-        ListNode* temp = middle->next;
-        middle->next = reverse(temp);
+        middle->next = reverse(middle->next);
 
         ListNode* head1 = head;
         ListNode* head2 = middle->next;
