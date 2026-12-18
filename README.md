@@ -11,6 +11,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -27,4 +28,9 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0237-delete-node-in-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 <!---LeetCode Topics End-->
