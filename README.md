@@ -15,6 +15,7 @@ My Leetcode solutions in C++.
 | [0020-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
+| [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Greedy
@@ -39,11 +40,13 @@ My Leetcode solutions in C++.
 ## Two Pointers
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0020-valid-parentheses) |
+| [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
 |  |
@@ -54,6 +57,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 ## Enumeration
 |  |
 | ------- |
