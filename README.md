@@ -6,6 +6,7 @@ My Leetcode solutions in C++.
 ## Array
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -13,6 +14,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
@@ -62,4 +64,8 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+## Math
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
