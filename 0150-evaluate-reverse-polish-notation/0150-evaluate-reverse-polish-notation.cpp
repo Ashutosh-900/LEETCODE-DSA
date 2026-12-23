@@ -42,6 +42,7 @@ public:
                 }
             }
         }
-        return st.top();
+        int value = st.top();
+        return value;
     }
 };
