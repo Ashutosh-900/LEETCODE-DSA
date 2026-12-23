@@ -13,8 +13,6 @@ public:
             min2 = nums[i];
            }
         }
-        sum += min1;
-        sum += min2;
-        return sum ;  
+        return sum+min1+min2;  
     }
 };
