@@ -9,6 +9,7 @@ My Leetcode solutions in C++.
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 ## Stack
@@ -18,6 +19,7 @@ My Leetcode solutions in C++.
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -36,6 +38,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 ## Linked List
 |  |
