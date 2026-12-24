@@ -18,6 +18,7 @@ My Leetcode solutions in C++.
 | [0020-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
@@ -78,4 +79,8 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
