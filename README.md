@@ -6,6 +6,7 @@ My Leetcode solutions in C++.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0001-two-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
@@ -95,6 +96,7 @@ My Leetcode solutions in C++.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
