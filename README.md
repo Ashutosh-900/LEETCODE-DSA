@@ -36,6 +36,7 @@ My Leetcode solutions in C++.
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 ## Monotonic Stack
@@ -58,6 +59,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -93,6 +95,7 @@ My Leetcode solutions in C++.
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Counting
