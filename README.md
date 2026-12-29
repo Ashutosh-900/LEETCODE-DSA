@@ -13,6 +13,7 @@ My Leetcode solutions in C++.
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -40,6 +41,7 @@ My Leetcode solutions in C++.
 | ------- |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 ## Monotonic Stack
 |  |
@@ -80,6 +82,7 @@ My Leetcode solutions in C++.
 ## Enumeration
 |  |
 | ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 ## Math
 |  |
@@ -100,10 +103,15 @@ My Leetcode solutions in C++.
 | [0001-two-sum](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Counting
 |  |
 | ------- |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+## Recursion
+|  |
+| ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
