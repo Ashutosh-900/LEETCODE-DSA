@@ -7,6 +7,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -41,6 +42,7 @@ My Leetcode solutions in C++.
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
@@ -65,6 +67,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -104,6 +107,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
