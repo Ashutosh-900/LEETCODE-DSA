@@ -18,6 +18,7 @@ My Leetcode solutions in C++.
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -177,6 +178,7 @@ My Leetcode solutions in C++.
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
