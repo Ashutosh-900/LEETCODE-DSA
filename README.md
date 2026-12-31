@@ -15,6 +15,7 @@ My Leetcode solutions in C++.
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -113,6 +114,7 @@ My Leetcode solutions in C++.
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
@@ -122,6 +124,7 @@ My Leetcode solutions in C++.
 ## Counting
 |  |
 | ------- |
+| [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
