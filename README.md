@@ -17,6 +17,7 @@ My Leetcode solutions in C++.
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -52,6 +53,7 @@ My Leetcode solutions in C++.
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -103,6 +105,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Range Minimum/Maximum Query
@@ -166,17 +169,20 @@ My Leetcode solutions in C++.
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -189,4 +195,12 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
