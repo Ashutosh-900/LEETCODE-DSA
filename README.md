@@ -45,6 +45,7 @@ My Leetcode solutions in C++.
 | [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
+| [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 ## Monotonic Stack
@@ -72,6 +73,7 @@ My Leetcode solutions in C++.
 | [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Bracket Sequences
 |  |
@@ -111,6 +113,7 @@ My Leetcode solutions in C++.
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1207-unique-number-of-occurrences) |
+| [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -119,6 +122,7 @@ My Leetcode solutions in C++.
 ## Counting
 |  |
 | ------- |
+| [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Recursion
