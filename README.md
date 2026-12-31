@@ -13,6 +13,7 @@ My Leetcode solutions in C++.
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
@@ -49,6 +50,7 @@ My Leetcode solutions in C++.
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2094-finding-3-digit-even-numbers) |
@@ -67,6 +69,7 @@ My Leetcode solutions in C++.
 ## Two Pointers
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 | [0844-backspace-string-compare](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0844-backspace-string-compare) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## String
@@ -168,6 +171,7 @@ My Leetcode solutions in C++.
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
+| [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 ## Quickselect
 |  |
 | ------- |
@@ -177,4 +181,12 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0347-top-k-frequent-elements) |
+## Binary Search
+|  |
+| ------- |
+| [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
+## Sliding Window
+|  |
+| ------- |
+| [0658-find-k-closest-elements](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0658-find-k-closest-elements) |
 <!---LeetCode Topics End-->
