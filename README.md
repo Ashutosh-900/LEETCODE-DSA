@@ -10,6 +10,7 @@ My Leetcode solutions in C++.
 | [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0739-daily-temperatures) |
@@ -44,6 +45,7 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0049-group-anagrams) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0242-valid-anagram) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0769-max-chunks-to-make-sorted) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/1657-determine-if-two-strings-are-close) |
@@ -152,4 +154,16 @@ My Leetcode solutions in C++.
 |  |
 | ------- |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Ashutosh-900/LEETCODE-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
